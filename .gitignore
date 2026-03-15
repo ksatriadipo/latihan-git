@@ -17,3 +17,6 @@ temp/
 
 # Git specific
 .DS_Store
+
+# Data files
+*.nc
